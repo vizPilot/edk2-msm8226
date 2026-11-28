@@ -1,7 +1,7 @@
 Attempt to create a minimal EDK2 for some MSM8226 Samsung devices
 
 ## Status
-Boots to EFI shell, eMMC is working, the memory map is from WP target, ACPI from Lumia 830.
+Boots to Windows PE (tested with Windows RT 8.1 Setup), eMMC is working, the memory map is from WP target, ACPI from Lumia 830.
 
 ## Building
 Tested on Ubuntu 24.04.
