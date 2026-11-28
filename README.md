@@ -45,3 +45,5 @@ SmdRpmDxe driver is also from Dominduchami's [Lumia830Pkg](https://github.com/Do
 KeypadDeviceImplLib driver is from cat12300000's [edk2-msm8226-hl3gds](https://github.com/cat12300000/edk2-msm8226-hl3gds).
 
 SmBiosTableDxe driver is also from Dominduchami's [Lumia830Pkg](https://github.com/Dominduchami/Lumia830Pkg).
+
+Claude AI for helping me
