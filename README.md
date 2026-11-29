@@ -46,6 +46,6 @@ KeypadDeviceImplLib driver is from cat12300000's [edk2-msm8226-hl3gds](https://g
 
 SmBiosTableDxe driver is also from Dominduchami's [Lumia830Pkg](https://github.com/Dominduchami/Lumia830Pkg).
 
-WinKernelFixupDxe driver is also from notnoelchannel2's [edk2-goyawifi](https://github.com/samsung-goya/edk2-goyawifi).
+WinKernelFixupDxe driver is from notnoelchannel2's [edk2-goyawifi](https://github.com/samsung-goya/edk2-goyawifi).
 
 Claude AI for helping me
