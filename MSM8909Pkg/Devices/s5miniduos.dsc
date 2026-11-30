@@ -16,6 +16,9 @@
   gArmTokenSpaceGuid.PcdSystemMemoryBase|0x00000000
   gArmTokenSpaceGuid.PcdSystemMemorySize|0x60000000
   
+  # Touchscreen AVDD enable: PM8226 GPIO 6 (Cypress cyttsp5)
+  gMSM8909PkgTokenSpaceGuid.PcdTouchAvddPmGpio|6
+
   # Framebuffer (720x1280)
   gMSM8909PkgTokenSpaceGuid.PcdMipiFrameBufferWidth|720
   gMSM8909PkgTokenSpaceGuid.PcdMipiFrameBufferHeight|1280

@@ -1,0 +1,39 @@
+## @file
+#  Powers up the Cypress TrueTouch (cyttsp5) touchscreen of the Galaxy S5 Mini (kmini3g) and
+#  leaves its bus pins in GPIO mode so the OS can bit-bang I2C on them (i2c-gpio, SDA=18 SCL=19).
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+##
+
+[Defines]
+  INF_VERSION                    = 0x0001001B
+  BASE_NAME                      = TouchPowerDxe
+  FILE_GUID                      = 3002d4cf-8e7f-4b3d-8739-fcfb7a341fa2
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = TouchPowerDxeEntry
+
+[Sources]
+  TouchPowerDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MSM8909Pkg/MSM8909Pkg.dec
+
+[LibraryClasses]
+  BaseMemoryLib
+  DebugLib
+  PcdLib
+  TimerLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Pcd]
+  gMSM8909PkgTokenSpaceGuid.PcdTouchAvddPmGpio
+
+[Protocols]
+  gQcomPm8x41ProtocolGuid
+  gQcomGpioTlmmProtocolGuid
+
+[Depex]
+  gQcomPm8x41ProtocolGuid AND gQcomGpioTlmmProtocolGuid

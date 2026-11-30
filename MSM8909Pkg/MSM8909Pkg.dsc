@@ -403,6 +403,7 @@
   # ntoskrnl fixup
   #
   MSM8909Pkg/Drivers/WinKernelFixupDxe/WinKernelFixupDxe.inf
+  MSM8909Pkg/Drivers/TouchPowerDxe/TouchPowerDxe.inf
 
   #
   # SMBIOS Support
