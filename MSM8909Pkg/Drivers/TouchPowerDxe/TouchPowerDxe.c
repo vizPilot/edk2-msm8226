@@ -21,14 +21,15 @@
   SPDX-License-Identifier: BSD-2-Clause-Patent
 **/
 
-#include <Uefi.h>
+#include <PiDxe.h>
+
 #include <Library/BaseMemoryLib.h>
 #include <Library/DebugLib.h>
+#include <Library/LKEnvLib.h>
 #include <Library/PcdLib.h>
+#include <Library/QcomGpioTlmmLib.h>
+#include <Library/QcomPm8x41Lib.h>
 #include <Library/TimerLib.h>
-#include <Library/UefiBootServicesTableLib.h>
-#include <Protocol/QcomGpioTlmm.h>
-#include <Protocol/QcomPm8x41.h>
 
 #define TOUCH_IRQ_GPIO   17
 #define TOUCH_SDA_GPIO   18
@@ -43,26 +44,19 @@ TouchPowerDxeEntry (
   IN EFI_SYSTEM_TABLE  *SystemTable
   )
 {
-  QCOM_PM8X41_PROTOCOL      *Pm;
-  QCOM_GPIO_TLMM_PROTOCOL   *Tlmm;
   struct pm8x41_gpio        Cfg;
   UINT32                    AvddGpio;
   UINTN                     Pins[3] = { TOUCH_IRQ_GPIO, TOUCH_SDA_GPIO, TOUCH_SCL_GPIO };
   UINTN                     I;
-  EFI_STATUS                Status;
 
   AvddGpio = FixedPcdGet32 (PcdTouchAvddPmGpio);
   if (AvddGpio == 0) {
     return EFI_SUCCESS;
   }
 
-  Status = gBS->LocateProtocol (&gQcomPm8x41ProtocolGuid, NULL, (VOID **)&Pm);
-  if (EFI_ERROR (Status)) {
-    return Status;
-  }
-  Status = gBS->LocateProtocol (&gQcomGpioTlmmProtocolGuid, NULL, (VOID **)&Tlmm);
-  if (EFI_ERROR (Status)) {
-    return Status;
+  // gPm8x41 / gGpioTlmm are set by the Pm8x41Lib / GpioTlmmLib constructors
+  if ((gPm8x41 == NULL) || (gGpioTlmm == NULL)) {
+    return EFI_NOT_READY;
   }
 
   // AVDD: PM8226 GPIO, CMOS push-pull output, driven high (function field = output level)
@@ -73,16 +67,16 @@ TouchPowerDxeEntry (
   Cfg.vin_sel       = 3;
   Cfg.out_strength  = PM_GPIO_OUT_DRIVE_HIGH;
   Cfg.function      = PM_GPIO_FUNC_HIGH;
-  Pm->pm8x41_gpio_config ((UINT8)AvddGpio, &Cfg);
+  gPm8x41->pm8x41_gpio_config ((UINT8)AvddGpio, &Cfg);
 
   // let the supply settle before anything talks to the controller
   MicroSecondDelay (20 * 1000);
 
   // bus and interrupt pins: plain GPIO, input, no internal pull
-  for (I = 0; I < ARRAY_SIZE (Pins); I++) {
-    Tlmm->SetFunction (Pins[I], TLMM_FUNC_GPIO);
-    Tlmm->SetPull (Pins[I], GPIO_PULL_NONE);
-    Tlmm->DirectionInput (Pins[I]);
+  for (I = 0; I < sizeof (Pins) / sizeof (Pins[0]); I++) {
+    gGpioTlmm->SetFunction (Pins[I], TLMM_FUNC_GPIO);
+    gGpioTlmm->SetPull (Pins[I], GPIO_PULL_NONE);
+    gGpioTlmm->DirectionInput (Pins[I]);
   }
 
   DEBUG ((DEBUG_INFO, "TouchPower: PM GPIO %d high, TLMM %d/%d/%d as GPIO\n",

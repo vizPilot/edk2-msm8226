@@ -18,14 +18,16 @@
 
 [Packages]
   MdePkg/MdePkg.dec
+  ArmPkg/ArmPkg.dec
   MSM8909Pkg/MSM8909Pkg.dec
 
 [LibraryClasses]
   BaseMemoryLib
   DebugLib
+  GpioTlmmLib
   PcdLib
+  Pm8x41Lib
   TimerLib
-  UefiBootServicesTableLib
   UefiDriverEntryPoint
 
 [Pcd]
