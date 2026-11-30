@@ -1,5 +1,12 @@
 Attempt to create a minimal EDK2 for some MSM8226 Samsung devices
 
+## Devices supported
+Samsung Galaxy S5 Mini (kmini3g)
+
+Samsung Galaxy Tab 4 10.1 3G (matisse3g)
+
+Samsung Galaxy S3 Neo (s3ve3g) (not tested but should work)
+
 ## Status
 Boots to Windows PE (tested with Windows RT 8.1 Setup), eMMC is working, the memory map is from WP target, ACPI from Lumia 830.
 
