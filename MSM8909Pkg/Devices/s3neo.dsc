@@ -15,7 +15,10 @@
   # System Memory (1.5GB)
   gArmTokenSpaceGuid.PcdSystemMemoryBase|0x00000000
   gArmTokenSpaceGuid.PcdSystemMemorySize|0x60000000
-  
+
+  # Melfas MMS144 touch screen has not avdd PMIC GPIO i think
+  gMSM8909PkgTokenSpaceGuid.PcdTouchAvddPmGpio|0
+
   # Framebuffer (720x1280)
   gMSM8909PkgTokenSpaceGuid.PcdMipiFrameBufferWidth|720
   gMSM8909PkgTokenSpaceGuid.PcdMipiFrameBufferHeight|1280

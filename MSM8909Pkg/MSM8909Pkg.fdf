@@ -194,9 +194,10 @@ READ_LOCK_STATUS   = TRUE
   INF MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe.inf
 
   #
-  # ntoskrnl fixup
+  # ntoskrnl fixup and Touch Power
   #
   INF MSM8909Pkg/Drivers/WinKernelFixupDxe/WinKernelFixupDxe.inf
+  INF MSM8909Pkg/Drivers/TouchPowerDxe/TouchPowerDxe.inf
 
   #
   # SMBIOS Support

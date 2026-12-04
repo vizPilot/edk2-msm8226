@@ -169,8 +169,8 @@
 [PcdsFixedAtBuild.common]
   gEfiMdePkgTokenSpaceGuid.PcdDefaultTerminalType|4
 
-  gEfiMdeModulePkgTokenSpaceGuid.PcdFirmwareVendor|L"Some Random Trap Artist In Chile"
-  gEfiMdeModulePkgTokenSpaceGuid.PcdFirmwareVersionString|L"0.1-rc2"
+  gEfiMdeModulePkgTokenSpaceGuid.PcdFirmwareVendor|L"DtMF"
+  gEfiMdeModulePkgTokenSpaceGuid.PcdFirmwareVersionString|L"0.2-rc2"
   gEfiMdeModulePkgTokenSpaceGuid.PcdAcpiDefaultOemId|"QCOM  "
   gEfiMdeModulePkgTokenSpaceGuid.PcdAcpiDefaultOemTableId|0x324B44454D4F4351
   gEfiMdeModulePkgTokenSpaceGuid.PcdAcpiDefaultOemRevision|0x00008960
@@ -400,9 +400,10 @@
   MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe.inf
 
   #
-  # ntoskrnl fixup
+  # ntoskrnl fixup and Touch Power
   #
   MSM8909Pkg/Drivers/WinKernelFixupDxe/WinKernelFixupDxe.inf
+  MSM8909Pkg/Drivers/TouchPowerDxe/TouchPowerDxe.inf
 
   #
   # SMBIOS Support
