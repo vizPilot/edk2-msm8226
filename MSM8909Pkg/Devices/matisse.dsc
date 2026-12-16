@@ -16,8 +16,8 @@
   gArmTokenSpaceGuid.PcdSystemMemoryBase|0x00000000
   gArmTokenSpaceGuid.PcdSystemMemorySize|0x60000000
   
-  # Touchscreen AVDD enable: PM8226 GPIO 6 (Atmel MXT1188S)
-  gMSM8909PkgTokenSpaceGuid.PcdTouchAvddPmGpio|6
+  # Touchscreen AVDD enable: i dont know (Atmel MXT1188S)
+  gMSM8909PkgTokenSpaceGuid.PcdTouchAvddPmGpio|0
 
   # Framebuffer (1280x800)
   gMSM8909PkgTokenSpaceGuid.PcdMipiFrameBufferWidth|1280
