@@ -113,7 +113,7 @@
   gQcomTokenSpaceGuid.PcdPmicArbChannelNum|0|UINT64|0x00000094
   gQcomTokenSpaceGuid.PcdPmicArbOwnerId|0|UINT64|0x00000095
 
-# MMCHSDxe
+  # MMCHSDxe
   gQcomTokenSpaceGuid.PcdMmcSdc1BamBase|0|UINT64|0x000000c0
   gQcomTokenSpaceGuid.PcdMmcSdc2BamBase|0|UINT64|0x000000c1
   gQcomTokenSpaceGuid.PcdMmcSdc3BamBase|0|UINT64|0x000000c2
