@@ -57,9 +57,12 @@
   KeypadDeviceHelperLib|MSM8909Pkg/Library/KeypadDeviceHelperLib/KeypadDeviceHelperLib.inf
   KeypadDeviceImplLib|MSM8909Pkg/Library/KeypadDeviceImplLib/KeypadDeviceImplLib.inf
   DloadUtilLib|MSM8909Pkg/Library/DloadUtilLib/DloadUtilLib.inf
+  PlatformIdLib|MSM8909Pkg/Library/PlatformIdLib/PlatformIdLib.inf
   QcomPlatformClockInitLib|MSM8909Pkg/Library/QcomPlatformClockInitLib/QcomPlatformClockInitLib.inf
+  QcomTargetBoardLib|MSM8909Pkg/Library/QcomTargetBoardLib/QcomTargetBoardLib.inf
   QcomPlatformMmcLib|MSM8909Pkg/Library/PlatformMmcLib/QcomPlatformMmcLib.inf
   QcomPlatformMmcClockOverrideLib|MSM8909Pkg/Library/QcomPlatformMmcClockOverrideLib/QcomPlatformMmcClockOverrideLib.inf
+  QcomUsbPhyLib|MSM8909Pkg/Library/QcomUsbPhyLib/QcomUsbPhyLib.inf
   QcomTargetMmcSdhciLib|MSM8909Pkg/Library/TargetMmcSdhciLib/QcomTargetMmcSdhciLib.inf
   LcmLib|MSM8909Pkg/Library/LcmLib/LcmLib.inf
   MicroLibC|MSM8909Pkg/Library/MicroLibC/MicroLibC.inf
@@ -107,6 +110,7 @@
 
   # SoC Drivers
   QcomPlatformClockInitLib|MSM8909Pkg/Library/QcomPlatformClockInitLib/QcomPlatformClockInitLib.inf
+  BoardLib|MSM8909Pkg/Drivers/BoardDxe/BoardImplLib.inf
   SmemLib|MSM8909Pkg/Drivers/SmemDxe/SmemImplLib.inf
 
 [LibraryClasses.common.SEC]
@@ -116,6 +120,7 @@
   MemoryAllocationLib|EmbeddedPkg/Library/PrePiMemoryAllocationLib/PrePiMemoryAllocationLib.inf
   PrePiHobListPointerLib|ArmPlatformPkg/Library/PrePiHobListPointerLib/PrePiHobListPointerLib.inf
   SmemLib|MSM8909Pkg/Drivers/SmemDxe/SmemImplLib.inf
+  BoardLib|MSM8909Pkg/Drivers/BoardDxe/BoardImplLib.inf
   RpmLib|MSM8909Pkg/Drivers/SmdRpmDxe/RpmLib.inf
 
   # SoC Drivers
@@ -133,7 +138,9 @@
   Pm8x41Lib|MSM8909Pkg/Drivers/Pm8x41Dxe/Pm8x41Lib.inf
   ClockLib|MSM8909Pkg/Drivers/ClockDxe/ClockImplLib.inf
   SmemLib|MSM8909Pkg/Drivers/SmemDxe/SmemImplLib.inf
+  BoardLib|MSM8909Pkg/Drivers/BoardDxe/BoardImplLib.inf
   RpmLib|MSM8909Pkg/Drivers/SmdRpmDxe/RpmLib.inf
+  QcomPlatformUsbLib|MSM8909Pkg/Library/QcomPlatformUsbLib/QcomPlatformUsbLib.inf
 
 [LibraryClasses.common.UEFI_APPLICATION]
   # SoC Drivers
@@ -142,6 +149,7 @@
   Pm8x41Lib|MSM8909Pkg/Drivers/Pm8x41Dxe/Pm8x41Lib.inf
   ClockLib|MSM8909Pkg/Drivers/ClockDxe/ClockImplLib.inf
   SmemLib|MSM8909Pkg/Drivers/SmemDxe/SmemImplLib.inf
+  BoardLib|MSM8909Pkg/Drivers/BoardDxe/BoardImplLib.inf
   RpmLib|MSM8909Pkg/Drivers/SmdRpmDxe/RpmLib.inf
 
 [LibraryClasses.common.UEFI_DRIVER]
@@ -151,6 +159,7 @@
   Pm8x41Lib|MSM8909Pkg/Drivers/Pm8x41Dxe/Pm8x41Lib.inf
   ClockLib|MSM8909Pkg/Drivers/ClockDxe/ClockImplLib.inf
   SmemLib|MSM8909Pkg/Drivers/SmemDxe/SmemImplLib.inf
+  BoardLib|MSM8909Pkg/Drivers/BoardDxe/BoardImplLib.inf
   RpmLib|MSM8909Pkg/Drivers/SmdRpmDxe/RpmLib.inf
 
 
@@ -350,7 +359,9 @@
   MSM8909Pkg/Drivers/ClockDxe/ClockDxe.inf
   MSM8909Pkg/Drivers/SdhciMMCHSDxe/SdhciMMCHS.inf
   MSM8909Pkg/Drivers/SmemDxe/SmemDxe.inf
+  MSM8909Pkg/Drivers/BoardDxe/BoardDxe.inf
   MSM8909Pkg/Drivers/SmdRpmDxe/RpmDxe.inf
+  MSM8909Pkg/Drivers/UsbDxe/UsbDxe.inf
 
   #
   # Virtual Keyboard

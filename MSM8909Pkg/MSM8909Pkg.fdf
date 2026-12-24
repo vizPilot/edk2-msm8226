@@ -153,7 +153,10 @@ READ_LOCK_STATUS   = TRUE
   INF MSM8909Pkg/Drivers/ClockDxe/ClockDxe.inf
   INF MSM8909Pkg/Drivers/SdhciMMCHSDxe/SdhciMMCHS.inf
   INF MSM8909Pkg/Drivers/SmemDxe/SmemDxe.inf
+  INF MSM8909Pkg/Drivers/BoardDxe/BoardDxe.inf
   INF MSM8909Pkg/Drivers/SmdRpmDxe/RpmDxe.inf
+  INF MSM8909Pkg/Drivers/UsbDxe/UsbDxe.inf
+
   #
   # USB Host Support
   #

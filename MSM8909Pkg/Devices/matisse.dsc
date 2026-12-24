@@ -7,7 +7,7 @@
   SUPPORTED_ARCHITECTURES        = ARM
   BUILD_TARGETS                  = DEBUG|RELEASE
   SKUID_IDENTIFIER               = DEFAULT
-  FLASH_DEFINITION               = MSM8909Pkg/MSM8909Pkg.fdf
+  FLASH_DEFINITION               = MSM8909Pkg/Devices/matisse.fdf
 
 !include MSM8909Pkg/MSM8909Pkg.dsc
 
