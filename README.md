@@ -47,6 +47,8 @@ SimpleFbDxe screen driver is from imbushuo's [Lumia950XLPkg](https://github.com/
 
 SmemDxe driver is from Dominduchami's [Lumia830Pkg](https://github.com/Dominduchami/Lumia830Pkg).
 
+UsbDxe and BoardDxe driver and libraries are from EFIDroid [uefi_edk2packages_EFIDroidPkg](https://github.com/efidroid/uefi_edk2packages_EFIDroidPkg).
+
 SmdRpmDxe driver is also from Dominduchami's [Lumia830Pkg](https://github.com/Dominduchami/Lumia830Pkg).
 
 KeypadDeviceImplLib driver is from cat12300000's [edk2-msm8226-hl3gds](https://github.com/cat12300000/edk2-msm8226-hl3gds).
