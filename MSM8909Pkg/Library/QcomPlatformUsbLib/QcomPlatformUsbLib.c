@@ -91,6 +91,7 @@ STATIC VOID hsusb_clock_init(target_usb_iface_t *iface)
 
 EFI_STATUS LibQcomPlatformUsbGetInterface(target_usb_iface_t *iface)
 {
+  iface->controller = L"ci";
   iface->usb_init   = target_usb_init;
   iface->clock_init = hsusb_clock_init;
 
